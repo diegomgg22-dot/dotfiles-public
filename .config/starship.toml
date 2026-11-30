@@ -1,0 +1,22 @@
+add_newline = true
+format = """
+$cmd_duration$directory$git_branch
+
+$character"""
+
+[cmd_duration]
+min_time = 0
+show_milliseconds = false
+format = "[\ue0b6](fg:#c8ccd4)[\U000F051F $duration](bg:#c8ccd4 fg:#1e1e2e)[\ue0b4](fg:#c8ccd4) "
+
+[directory]
+home_symbol = "\U000F02DC"
+truncation_length = 3
+format = "[\ue0b6](fg:#c8ccd4)[\U000F024B → $path](bg:#c8ccd4 fg:#1e1e2e)[\ue0b4](fg:#c8ccd4) "
+
+[git_branch]
+format = "[\ue0b6](fg:#89b4fa)[\ue0a0 $branch](bg:#89b4fa fg:#1e1e2e)[\ue0b4](fg:#89b4fa) "
+
+[character]
+success_symbol = "[• ▶](fg:#7f849c)"
+error_symbol = "[• ▶](fg:#f38ba8)"
