@@ -1,0 +1,6 @@
+ani-cli
+cbonsai
+manga-tui
+rain
+spicetify-cli
+zoom
