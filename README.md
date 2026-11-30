@@ -1,4 +1,4 @@
-# dotfiles · Ayanami-Rei
+# dotfiles · Ayanami-Rei (Mine)
 
 Mi configuración de **CachyOS + Hyprland + Noctalia**.
 Terminal minimalista con prompt en pastillas, Spotify con look de terminal y reproductor con letras sincronizadas en la barra.
